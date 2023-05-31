@@ -1,7 +1,7 @@
 ## Requirement
 - Required database postgres or mongodb and you must create database before running app
 - This program running with docker
-- [Has download binary for migrate table in](https://github.com/BlackMocca/migrate)
+- [`Migrate` Has download binary for migrate table in](https://github.com/BlackMocca/migrate)
 
 ## Environment
 | Key  | ExampleValue | Description |

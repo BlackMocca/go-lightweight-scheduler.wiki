@@ -114,3 +114,56 @@ trigger scheduler ให้ทำงานทันที หรือสาม�
     "job_id": "eb8f2e38-6c34-4161-b067-c0078fa96b34"
 }
 ```
+
+## Job
+### `GET /v1/job/:job_id`
+ดึงข้อมูลรายละเอียดของ job 
+
+| Parameter  | Type | Description |
+| ------------- | ------------- | ------------- |
+| job_id  | string  | รหัสของ job_id |
+
+
+```
+{
+    "job": {
+        "scheduler_name": "example_work_without_cronjob",
+        "job_id": "eb8f2e38-6c34-4161-b067-c0078fa96b34",
+        "status": "SUCCESS",
+        "start_datetime": "2023-05-31T20:19:00Z",
+        "end_datetime": "2023-05-31T20:19:00.072134Z",
+        "created_at": "2023-05-31T20:18:46.797703Z",
+        "updated_at": "2023-05-31T20:19:00.072134Z",
+        "trigger": {
+            "scheduler_name": "example_work_without_cronjob",
+            "execute_datetime": "2023-05-31T20:19:00+07:00",
+            "job_id": "eb8f2e38-6c34-4161-b067-c0078fa96b34",
+            "config": {
+                "trigger_only1": "hello"
+            },
+            "type": "EXTERNAL",
+            "is_trigger": true,
+            "is_active": true,
+            "created_at": "2023-05-31T20:18:34.906987Z",
+            "updated_at": "2023-05-31T20:18:34.906987Z"
+        },
+        "job_running_tasks": [
+            {
+                "id": 530,
+                "scheduler_name": "example_work_without_cronjob",
+                "job_id": "eb8f2e38-6c34-4161-b067-c0078fa96b34",
+                "status": "SUCCESS",
+                "name": "test1",
+                "type": "BASE_TASK",
+                "execution_name": "GolangExecutor",
+                "start_datetime": "2023-05-31T20:19:00.06156Z",
+                "end_datetime": "2023-05-31T20:19:00.069584Z",
+                "created_at": "2023-05-31T20:19:00.069584Z",
+                "updated_at": "2023-05-31T20:19:00.069584Z",
+                "exception": "",
+                "stacktrace": ""
+            }
+        ]
+    }
+}
+```

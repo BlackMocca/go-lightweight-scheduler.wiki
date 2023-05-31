@@ -1,7 +1,6 @@
 ## Requirement
 - Required database postgres or mongodb and you must create database before running app
-- This program running with docker
-- [`Migrate` Has download binary for migrate table in](https://github.com/BlackMocca/migrate)
+- This program running with docker image
 
 ## Environment
 | Key  | ExampleValue | Description |
@@ -11,3 +10,15 @@
 | API_AUTH_BASIC_AUTH_PASSWORD  |  admin@1234 | password ที่ใช้สำหรับ basicauth |
 | API_AUTH_API_KEY_NAME  |  apikey | ชื่อของ KEY ที่ใช้บน `request.header` |
 | API_AUTH_API_KEY_VALUE  |  dbbb9d9923e4 | ค่าของ APIKEY ที่ใช้ verify จาก `request.header` |
+| API_AUTH_API_KEY_VALUE  |  dbbb9d9923e4 | ค่าของ APIKEY ที่ใช้ verify จาก `request.header` |
+| MIGRATE_TABLE | [false,true] | กำหนด เมื่อรัน application จะให้ migrate table หรือไม่ |
+| DATABASE_ADAPTER | [postgres, mongodb] | กำหนดให้ใช้ฐานข้อมูล ประเภทใด `mongodb not support` |
+| DATABASE_URL | connectionstring | เชื่อมต่อ​ฐานข้อมูลผ่าน connection string |
+
+### example database_url
+```postgres
+postgres://postgres:admin@scheduler-pg-db:5432/scheduler?sslmode=disable&idle_in_transaction_session_timeout=10000&idle_session_timeout=5000
+```
+```mongodb
+mongodb://user:pass@scheduler-mongo-db:27017/scheduler?ssl=false
+```

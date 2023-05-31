@@ -14,6 +14,7 @@
 | MIGRATE_TABLE | [false,true] | กำหนด เมื่อรัน application จะให้ migrate table หรือไม่ |
 | DATABASE_ADAPTER | [postgres, mongodb] | กำหนดให้ใช้ฐานข้อมูล ประเภทใด `mongodb not support` |
 | DATABASE_URL | connectionstring | เชื่อมต่อ​ฐานข้อมูลผ่าน connection string |
+| ENABLED_DAG_EXAMPLE | [false,true] | กำหนดว่า ไฟล์ example จะให้ใช้งานหรือไม่ |
 
 ### example database_url
 ```postgres

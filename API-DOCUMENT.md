@@ -58,7 +58,6 @@ Response
 ### `GET /v1/scheduler/:name`
 ดึงข้อมูลที่ schedule ทำงาน
 
-## Environment
 | Parameter  | Type | Description |
 | ------------- | ------------- | ------------- |
 | name  | string  | ชื่อของ scheduler |

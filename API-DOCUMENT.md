@@ -13,3 +13,44 @@
 ### Scheduler
 `GET /v1/schedulers`
 ดึงข้อมูลที่ schedule ทำงาน
+
+Example Request
+```
+curl --location --request GET 'http://127.0.0.1:3000/v1/schedulers' \
+--header 'apikey: dbbb9d9923e4' \
+--header 'Content-Type: application/json' 
+```
+Response
+```json
+{
+   "schedulers": [     
+        {
+            "name": "example_work_without_cronjob",
+            "cronjob_expression": "",
+            "is_running": true,
+            "arguments": {},
+            "last_run": "",
+            "next_run": "",
+            "previous_run": "",
+            "config": {
+                "max_active_concurrent": 32,
+                "retry_times": 0,
+                "retry_delay": 0,
+                "job_timeout": 0,
+                "job_mode": 1,
+                "is_handle_on_success": false,
+                "is_handle_on_error": false
+            },
+            "tasks": [
+                {
+                    "execution_name": "GolangExecutor",
+                    "name": "test1",
+                    "type": "BASE_TASK"
+                }
+            ]
+        }
+    ]
+}
+```
+
+```

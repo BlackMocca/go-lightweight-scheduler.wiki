@@ -99,3 +99,18 @@ Response
     }
 }
 ```
+
+### `POST /v1/scheduler/triggers`
+trigger scheduler ให้ทำงานทันที หรือสามารถตั้งค่าเวลาได้
+
+| Parameter  | Type | Description |
+| ------------- | ------------- | ------------- |
+| name  | string  | ชื่อของ scheduler |
+| execute_datetime | string | กำหนดเวลาที่จะให้ trigger ถ้าหากน้อยกว่าเวลาปัจจุบัน จะทำการ trigger ทันที |
+| config | [null, map] | เป็น dynamic value ใช้สำหรับทำ logic ใน task 
+
+```
+{
+    "job_id": "eb8f2e38-6c34-4161-b067-c0078fa96b34"
+}
+```

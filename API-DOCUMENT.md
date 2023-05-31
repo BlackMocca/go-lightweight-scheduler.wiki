@@ -55,4 +55,48 @@ Response
 }
 ```
 
+### `GET /v1/scheduler/:name`
+ดึงข้อมูลที่ schedule ทำงาน
+
+## Environment
+| Parameter  | Type | Description |
+| ------------- | ------------- | ------------- |
+| name  | string  | ชื่อของ scheduler |
+
+
+```
+{
+    "scheduler": {
+        "name": "example_golang_executor",
+        "cronjob_expression": "*/5 * * * *",
+        "is_running": true,
+        "arguments": {
+            "hi": "world"
+        },
+        "last_run": "2023-05-31T20:10:00+07:00",
+        "next_run": "2023-05-31T20:15:00+07:00",
+        "previous_run": "2023-05-31T20:05:00+07:00",
+        "config": {
+            "max_active_concurrent": 32,
+            "retry_times": 0,
+            "retry_delay": 0,
+            "job_timeout": 0,
+            "job_mode": 1,
+            "is_handle_on_success": true,
+            "is_handle_on_error": true
+        },
+        "tasks": [
+            {
+                "execution_name": "GolangExecutor",
+                "name": "testfoo1",
+                "type": "BASE_TASK"
+            },
+            {
+                "execution_name": "GolangExecutor",
+                "name": "testfoo2",
+                "type": "BASE_TASK"
+            }
+        ]
+    }
+}
 ```

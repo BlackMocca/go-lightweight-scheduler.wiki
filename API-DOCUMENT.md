@@ -26,12 +26,14 @@ Response
    "schedulers": [     
         {
             "name": "example_work_without_cronjob",
-            "cronjob_expression": "",
+            "cronjob_expression": "*/1 * * * *",
             "is_running": true,
-            "arguments": {},
-            "last_run": "",
-            "next_run": "",
-            "previous_run": "",
+            "arguments": {
+               "static": "dynamicconfig"
+            },
+            "last_run": "2023-05-31T20:06:00+07:00",
+            "next_run": "2023-05-31T20:06:00+07:00",
+            "previous_run": "2023-05-31T20:06:00+07:00",
             "config": {
                 "max_active_concurrent": 32,
                 "retry_times": 0,

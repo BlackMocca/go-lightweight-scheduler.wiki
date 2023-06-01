@@ -100,6 +100,18 @@ trigger scheduler ให้ทำงานทันที หรือสาม�
 | execute_datetime | string | กำหนดเวลาที่จะให้ trigger ถ้าหากน้อยกว่าเวลาปัจจุบัน จะทำการ trigger ทันที |
 | config | [null, map] | เป็น dynamic value ใช้สำหรับทำ logic ใน task 
 
+Request Body
+```
+{
+    "name": "example_work_without_cronjob",
+    "execute_datetime": "2023-05-31T20:19:00+07:00",
+    "config": {
+        "trigger_only1": "hello"
+    }
+}
+```
+
+Response
 ```
 {
     "job_id": "eb8f2e38-6c34-4161-b067-c0078fa96b34"
